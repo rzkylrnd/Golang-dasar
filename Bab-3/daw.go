@@ -8,7 +8,7 @@ func main() {
     var nama string = "Rizky"
 
     // Integer
-    var umur int = 17
+    var umur int = 18
 
     // Float
     var tinggi float64 = 160.5
